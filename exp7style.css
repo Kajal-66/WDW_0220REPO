@@ -1,0 +1,42 @@
+
+
+.container {
+    border: 1px solid black;
+    padding: 10px;
+    height: 150px;
+}
+
+
+h2 {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+
+
+.menu1 a {
+    display: inline;
+    background-color: lightblue;
+    padding: 8px;
+    margin: 3px;
+    color: black;
+    text-decoration: none;
+    gap: 5px 5px;
+    margin-bottom: 10px;
+}
+
+.menu2 a {
+    display: inline-block;
+    background-color: lightgreen;
+    padding: 8px;
+    margin: 3px;
+    color: black;
+    text-decoration: none;
+    margin-top: 18px;
+}
+
+
+
