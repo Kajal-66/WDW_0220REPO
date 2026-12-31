@@ -1,0 +1,381 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Layout */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background-color: #080808;
+    padding: 25px;
+    flex-shrink: 0;
+}
+
+.sidebar h1 {
+    color: #b58cff;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    color: #aaaaaa;
+    margin-bottom: 35px;
+}
+
+.sidebar h3 {
+    color: #b58cff;
+    margin-top: 25px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.sidebar p {
+    margin-bottom: 20px;
+    color: #cccccc;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    color: #b58cff;
+}
+
+.sidebar-bottom {
+    margin-top: 100px;
+    font-size: 12px;
+}
+
+/* Main Content */
+.main {
+    flex: 1;
+    padding: 30px;
+    padding-bottom: 130px;
+    min-width: 0;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.welcome {
+    color: #b58cff;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.top h2 {
+    margin-bottom: 8px;
+}
+
+.top p {
+    color: #aaaaaa;
+}
+
+.top input {
+    padding: 13px;
+    width: 240px;
+    border-radius: 25px;
+    border: none;
+    background-color: #292929;
+    color: white;
+}
+
+.main h2 {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Category Cards */
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.category {
+    width: 190px;
+    padding: 22px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.category h2 {
+    margin: 0 0 15px 0;
+    font-size: 35px;
+}
+
+.category h3 {
+    margin-bottom: 10px;
+}
+
+.category p {
+    font-size: 13px;
+    color: white;
+}
+
+.category:hover {
+    transform: translateY(-5px);
+}
+
+.romantic {
+    background-color: #873d62;
+}
+
+.english {
+    background-color: #315b70;
+}
+
+.workout {
+    background-color: #365b49;
+}
+
+.party {
+    background-color: #76512e;
+}
+
+/* Recently Played */
+.music-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.music-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+
+
+.music-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.music-card p {
+    color: #aaaaaa;
+    font-size: 13px;
+}
+
+/* Playlist Sections */
+.playlist-section {
+    display: block;
+    padding-top: 45px;
+    margin-bottom: 50px;
+    scroll-margin-top: 20px;
+}
+
+/* Playlist Banners */
+.playlist-banner {
+    padding: 40px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.playlist-banner p {
+    margin-bottom: 12px;
+    color: #eeeeee;
+}
+
+.playlist-banner h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.romantic-banner {
+    background-color: #873d62;
+}
+
+.english-banner {
+    background-color: #315b70;
+}
+
+.workout-banner {
+    background-color: #365b49;
+}
+
+.party-banner {
+    background-color: #76512e;
+}
+
+/* Song List */
+.song-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.song {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #202020;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.song:hover {
+    background-color: #303030;
+}
+
+.song-icon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background-color: #49375e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    color: #d5baff;
+}
+
+.song h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.song p {
+    color: #aaaaaa;
+    font-size: 13px;
+}
+
+/* Bottom Music Player */
+.player {
+    background-color: #202020;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #383838;
+}
+
+.player-song {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.player-cover {
+    background-color: #76518a;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.player-song h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.player-song p {
+    color: #aaaaaa;
+    font-size: 12px;
+}
+
+.player-controls {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 20px;
+}
+
+.play-button {
+    background-color: #b58cff;
+    color: black;
+    padding: 10px 13px;
+    border-radius: 50%;
+}
+
+.player-text {
+    color: #b58cff;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 700px) {
+
+    .sidebar {
+        width: 145px;
+        padding: 15px;
+    }
+
+    .main {
+        padding: 15px;
+        padding-bottom: 120px;
+    }
+
+    .top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .top input {
+        width: 100%;
+    }
+
+    .category {
+        width: 100%;
+    }
+
+    .playlist-banner {
+        padding: 25px;
+    }
+
+    .playlist-banner h1 {
+        font-size: 24px;
+    }
+
+    .player {
+        padding: 10px;
+    }
+
+    .player-text {
+        display: none;
+    }
+
+}
